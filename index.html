@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>C1–C2 Vocabulary – Ted Talk: Procrastination Monster</title>
+<style>
+ body {
+   font-family: Arial, sans-serif;
+   margin: 0;
+   background: #f8f8f8;
+ }
+ header {
+   background: #009655;
+   color: white;
+   padding: 20px;
+   font-size: 1.8rem;
+   font-weight: bold;
+ }
+ .container {
+   max-width: 900px;
+   margin: 30px auto;
+   background: white;
+   padding: 25px;
+   border-radius: 12px;
+   box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+ }
+ h2 {
+   color: #1a1a1a;
+   margin-top: 30px;
+ }
+ .sentence {
+   margin: 14px 0;
+   font-size: 1.05rem;
+ }
+ input[type=text] {
+   width: 200px;
+   max-width: 60%;
+   padding: 6px 8px;
+   border-radius: 6px;
+   border: 1px solid #ccc;
+   font-size: 1rem;
+ }
+ button {
+   margin: 20px 6px 0 0;
+   background: #009655;
+   color: white;
+   border: none;
+   padding: 10px 18px;
+   font-size: 1rem;
+   border-radius: 6px;
+   cursor: pointer;
+ }
+ button:hover {
+   background: #007c46;
+ }
+ .result {
+   margin-top: 20px;
+   font-size: 1.1rem;
+   font-weight: bold;
+ }
+ .correct { color: #009655; }
+ .incorrect { color: #c62828; }
+ .right-bg { background-color: #c8f7c5 !important; }
+ .wrong-bg { background-color: #f8c5c5 !important; }
+ .wordbank {
+   margin-top: 10px;
+   margin-bottom: 10px;
+   padding: 10px 12px;
+   background: #f0f7f3;
+   border-radius: 8px;
+   font-size: 0.98rem;
+ }
+ .wb-item {
+   cursor: pointer;
+   display: inline-block;
+   margin: 2px 4px;
+ }
+ .wb-item strong {
+   text-decoration: underline;
+ }
+</style>
+</head>
+<body>
+<header>Ted Talk – Procrastination Monster</header>
+<div class="container">
+  <p>Fill in the gaps and match the definitions using the target expressions from the TED Talk context. Choose from the word banks and click <strong>Check Answers</strong>.</p>
+
+  <!-- WORD BANK FOR EXERCISE 1 -->
+  <div class="wordbank" id="wordbank1"><strong>Word bank (Exercise 1):</strong> <span id="words1"></span></div>
+
+  <h2>Exercise 1 – Gap‑Fill (1–13)</h2>
+
+  <div class="sentence">1. She looked utterly <input type="text" id="q1"> when the unexpected question came up.</div>
+  <div class="sentence">2. Finishing the long‑term project gave him deep <input type="text" id="q2">.</div>
+  <div class="sentence">3. Her explanation was based on a highly <input type="text" id="q3"> analysis of the problem.</div>
+  <div class="sentence">4. The idea had remained <input type="text" id="q4"> for years until new evidence emerged.</div>
+  <div class="sentence">5. During the debate, he suddenly had an <input type="text" id="q5"> that changed his perspective.</div>
+  <div class="sentence">6. Rumours began to <input type="text" id="q6"> quickly across the online community.</div>
+  <div class="sentence">7. The unexpected cancellation created complete <input type="text" id="q7"> in the venue.</div>
+  <div class="sentence">8. Once the campaign gained <input type="text" id="q8">, support grew rapidly.</div>
+  <div class="sentence">9. Every <input type="text" id="q9"> in the stadium held their breath as the final shot was taken.</div>
+  <div class="sentence">10. Students often try to <input type="text" id="q10"> a semester’s worth of material into one night.</div>
+  <div class="sentence">11. Improving your <input type="text" id="q11"> can significantly boost your productivity.</div>
+  <div class="sentence">12. She pulled an <input type="text" id="q12"> to finish her report before the deadline.</div>
+  <div class="sentence">13. Building in regular <input type="text" id="q13"> time can actually make you more focused when you work.</div>
+
+  <button onclick="checkAnswers()">Check Answers</button>
+<button onclick="resetFields()">Reset</button>
+<button onclick="showCorrect()">Show Answers</button>
+
+<!-- WORD BANK FOR EXERCISE 2 -->
+  <div class="wordbank" id="wordbank2"><strong>Word bank (Exercise 2):</strong> <span id="words2"></span></div>
+
+  <h2>Exercise 2 – Match the Definitions (14–25)</h2>
+  <p>Type the correct word that matches each definition.</p>
+
+  <div class="sentence">14. To form a clear mental image of something: <input type="text" id="q14"></div>
+  <div class="sentence">15. A strong feeling of fear or anxiety about something that may happen: <input type="text" id="q15"></div>
+  <div class="sentence">16. A long, formal research paper submitted for a degree: <input type="text" id="q16"></div>
+  <div class="sentence">17. A person who takes initiative without needing direction: <input type="text" id="q17"></div>
+  <div class="sentence">18. A result or effect of an action: <input type="text" id="q18"></div>
+  <div class="sentence">19. Relating to starting and running new businesses, especially when it involves risk: <input type="text" id="q19"></div>
+  <div class="sentence">20. A testable explanation for an observation or phenomenon: <input type="text" id="q20"></div>
+  <div class="sentence">21. To partly cover the same area or occur at the same time: <input type="text" id="q21"></div>
+  <div class="sentence">22. A situation that worsens step by step and seems out of control: <input type="text" id="q22"></div>
+  <div class="sentence">23. To study material again in order to prepare for an exam: <input type="text" id="q23"></div>
+  <div class="sentence">24. A time of great difficulty, danger or uncertainty: <input type="text" id="q24"></div>
+  <div class="sentence">25. Relating to a tribe or to a close‑knit cultural group: <input type="text" id="q25"></div>
+
+  <button onclick="checkAnswers()">Check Answers</button>
+  <button onclick="resetFields()">Reset</button>
+  <button onclick="showCorrect()">Show Answers</button>
+
+  <div id="result" class="result"></div>
+</div>
+
+<script>
+// ---------------- ANSWER KEY (25 items) ----------------
+const answers = {
+  // Exercise 1 – Gap‑Fill
+  q1: "perplexed",
+  q2: "gratification",
+  q3: "rational",
+  q4: "dormant",
+  q5: "epiphany",
+  q6: "propagate",
+  q7: "mayhem",
+  q8: "momentum",
+  q9: "spectator",
+  q10: "cram",
+  q11: "workflow",
+  q12: "all-nighter",
+  q13: "leisure",
+
+  // Exercise 2 – Match the Definitions
+  q14: "visualise",
+  q15: "dread",
+  q16: "thesis",
+  q17: "self-starter",
+  q18: "consequence",
+  q19: "entrepreneurial",
+  q20: "hypothesis",
+  q21: "overlap",
+  q22: "spiral",
+  q23: "revise",
+  q24: "crisis",
+  q25: "tribal"
+};
+
+// ---------------- CHECK ANSWERS ----------------
+function checkAnswers() {
+  let correct = 0;
+  const total = Object.keys(answers).length;
+
+  for (let key in answers) {
+    const field = document.getElementById(key);
+    if (!field) continue;
+    const user = field.value.trim().toLowerCase();
+    const sol = answers[key].toLowerCase();
+
+    field.classList.remove('right-bg', 'wrong-bg');
+
+    if (user === sol) {
+      field.classList.add('right-bg');
+      correct++;
+    } else {
+      field.classList.add('wrong-bg');
+    }
+  }
+
+  const result = document.getElementById('result');
+  if (correct === total) {
+    result.innerHTML = `<span class='correct'>Excellent! All correct (${correct}/${total}).</span>`;
+  } else {
+    result.innerHTML = `<span class='incorrect'>You got ${correct}/${total}. Try again.</span>`;
+  }
+}
+
+// ---------------- RESET ----------------
+function resetFields() {
+  for (let key in answers) {
+    const field = document.getElementById(key);
+    if (!field) continue;
+    field.value = '';
+    field.classList.remove('right-bg', 'wrong-bg');
+  }
+  document.getElementById('result').innerHTML = '';
+}
+
+// ---------------- SHOW CORRECT ----------------
+function showCorrect() {
+  for (let key in answers) {
+    const field = document.getElementById(key);
+    if (!field) continue;
+    field.value = answers[key];
+    field.classList.add('right-bg');
+  }
+  document.getElementById('result').innerHTML = `<span class='correct'>Correct answers shown.</span>`;
+}
+
+// ---------------- WORD BANK ----------------
+function shuffle(arr) {
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
+
+const wbWords = shuffle([
+  "perplexed","gratification","rational","dormant","epiphany",
+  "propagate","mayhem","momentum","spectator","cram",
+  "workflow","all-nighter","visualise","leisure","dread",
+  "thesis","self-starter","consequence","entrepreneurial","hypothesis",
+  "overlap","spiral","revise","crisis","tribal"
+]);
+
+// render both word banks
+document.addEventListener('DOMContentLoaded', () => {
+  const wb1 = document.getElementById('words1');
+  const wb2 = document.getElementById('words2');
+  const html = wbWords
+    .map(w => `<span class="wb-item" data-word="${w}"><strong>${w}</strong></span>`)
+    .join(' ');
+  if (wb1) wb1.innerHTML = html;
+  if (wb2) wb2.innerHTML = html;
+});
+
+// ---------------- CLICK TO INSERT FROM WORD BANK ----------------
+let activeField = null;
+
+document.addEventListener('focusin', e => {
+  if (e.target.tagName === 'INPUT') {
+    activeField = e.target;
+  }
+});
+
+document.addEventListener('click', e => {
+  const item = e.target.closest ? e.target.closest('.wb-item') : null;
+  if (item && activeField) {
+    activeField.value = item.dataset.word;
+    
+    activeField.classList.remove('right-bg', 'wrong-bg');
+  }
+});
+</script>
+
+</body>
+</html>
